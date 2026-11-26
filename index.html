@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>МИРА — два варианта сайта</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14171A">
+<style>
+@font-face{font-family:'Plex';src:url('_shared/fonts/plexsans-400-latin.woff2')format('woff2');font-weight:400;font-display:block;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Plex';src:url('_shared/fonts/plexsans-400-cyrillic.woff2')format('woff2');font-weight:400;font-display:block;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Plex';src:url('_shared/fonts/plexsans-500-latin.woff2')format('woff2');font-weight:500;font-display:block;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'Plex';src:url('_shared/fonts/plexsans-500-cyrillic.woff2')format('woff2');font-weight:500;font-display:block;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'PlexMono';src:url('_shared/fonts/plexmono-400-latin.woff2')format('woff2');font-weight:400;font-display:block;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:'PlexMono';src:url('_shared/fonts/plexmono-400-cyrillic.woff2')format('woff2');font-weight:400;font-display:block;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+
+:root{--ink:#14171A;--ink-deep:#0E1113;--on-dark:#E9EBEA;--muted-d:rgba(233,235,234,.74);--accent:#F58122;--line-d:rgba(233,235,234,.20);--pad:44px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--on-dark);font-family:'Plex',Arial,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.mono{font-family:'PlexMono',ui-monospace,monospace;font-size:12px;line-height:1.2;letter-spacing:.04em;text-transform:uppercase}
+a{color:inherit}
+
+.top{display:flex;justify-content:space-between;gap:24px;align-items:baseline;padding-block:28px;border-bottom:1px solid var(--line-d);color:var(--muted-d)}
+.top b{font-weight:500;color:var(--on-dark);letter-spacing:.08em}
+
+main{padding-block:clamp(56px,7vw,96px) clamp(56px,7vw,96px)}
+h1{margin:0;font-size:clamp(34px,4.4vw,60px);line-height:1.04;font-weight:500;letter-spacing:-.01em;max-width:22ch}
+.lead{margin:24px 0 0;max-width:56ch;font-size:clamp(17px,1.5vw,21px);line-height:1.45;color:var(--muted-d)}
+
+.vars{list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:0;border-top:1px solid var(--line-d)}
+.vars li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:24px 32px;align-items:start;padding-block:clamp(28px,3.4vw,44px);border-bottom:1px solid var(--line-d)}
+.vars__n{font-family:'PlexMono',ui-monospace,monospace;font-size:15px;line-height:1.2;letter-spacing:.04em;color:var(--accent);padding-top:6px}
+.vars__body h2{margin:0;font-size:clamp(24px,2.6vw,34px);line-height:1.1;font-weight:500;letter-spacing:-.01em}
+.vars__body p{margin:16px 0 0;max-width:62ch;font-size:16px;line-height:1.55;color:var(--on-dark)}
+.vars__meta{margin:16px 0 0;color:var(--muted-d);font-family:'PlexMono',ui-monospace,monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;min-width:184px;height:56px;padding:0 28px;background:var(--accent);color:var(--ink);text-decoration:none;border-radius:4px;font-size:16px;line-height:1;transition:background .2s linear,color .2s linear}
+.btn:hover{background:var(--on-dark);color:var(--ink)}
+.btn span{font-size:15px}
+
+.note{margin-top:clamp(40px,5vw,64px);padding-top:24px;border-top:1px solid var(--line-d);color:var(--muted-d);max-width:72ch}
+.note p{margin:0 0 12px;font-size:15px;line-height:1.5}
+.note p:last-child{margin-bottom:0}
+
+.ftr{padding-block:28px 40px;border-top:1px solid var(--line-d);color:var(--muted-d);display:flex;justify-content:space-between;gap:24px}
+
+@media (max-width:1000px){
+  .vars li{grid-template-columns:44px minmax(0,1fr);gap:16px 20px}
+  .btn{grid-column:1/3;justify-self:start;min-width:0;width:100%;max-width:320px}
+}
+@media (max-width:700px){
+  :root{--pad:20px}
+  .top{flex-direction:column;gap:6px;align-items:flex-start}
+  .ftr{flex-direction:column;gap:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <span class="mono"><b>МИРА</b> · тест вёрстки</span>
+    <span class="mono">26.11.2026</span>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <h1>Два варианта сайта</h1>
+    <p class="lead">Контент один и тот же: 30 000 наименований, 61 бренд, склад в Москве, доставка по России. Разные композиции. Смотрите с телефона и с ноутбука: важно, что читается сразу, а что приходится искать.</p>
+
+    <ul class="vars">
+      <li>
+        <span class="vars__n">A</span>
+        <div class="vars__body">
+          <h2>Спецификация</h2>
+          <p>Тёмный первый экран, справа реестр из шести товарных групп с числом брендов. Дальше — липкий указатель каталога и стена из 61 названия, сцена доставки как чертёж, прайс одной карточкой, форма заявки и подвал-контактный лист. Плотная типографика, один акцент — на действиях.</p>
+          <p class="vars__meta">IBM Plex Sans · IBM Plex Mono · 9 блоков · тёмная тема</p>
+        </div>
+        <a class="btn" href="variant-a/">Открыть A<span aria-hidden="true">→</span></a>
+      </li>
+      <li>
+        <span class="vars__n">B</span>
+        <div class="vars__body">
+          <h2>Сборка на ГигаЧате</h2>
+          <p>Светлее и просторнее: первый экран с конструктором заявки, ассортимент карточками по группам, отдельные блоки доставки и госзаказа, прайс и форма. Шесть кадров склада, другая сетка и другой ритм.</p>
+          <p class="vars__meta">Inter · Inter Tight · JetBrains Mono · 6 блоков · светлая тема</p>
+        </div>
+        <a class="btn" href="b/">Открыть B<span aria-hidden="true">→</span></a>
+      </li>
+    </ul>
+
+    <div class="note">
+      <p>Обе версии демонстрационные. Формы проверяют поля и показывают результат, но данные никуда не отправляются — это макет, а не рабочий приём заявок.</p>
+      <p>Страницы закрыты от индексации поисковиками и не попадут в выдачу. Вернитесь на эту страницу кнопкой «назад к выбору» в левом нижнем углу любого варианта.</p>
+    </div>
+  </div>
+</main>
+
+<div class="wrap">
+  <div class="ftr">
+    <span class="mono">ТД «МИРА» · опт масел и автохимии</span>
+    <span class="mono">Демо · не для индексации</span>
+  </div>
+</div>
+</body>
+</html>
